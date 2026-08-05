@@ -1,3 +1,5 @@
+ALLABAKSHA SANADI
+
 # 💫 About Me:
 💻 Currently working on: Full Stack Web Applications, AI-powered Projects<br>🤝 Looking to collaborate on: Open Source, React, Node.js & AI Projects<br>🚀 Looking for help with: System Design, DevOps, Cloud Deployment<br>🌱 Currently learning: React, Node.js, PostgreSQL, Docker, AI Integration<br>💬 Ask me about: Java, JavaScript, React, Full Stack Development<br>⚡ Fun fact: I enjoy turning ideas into real applications and continuously improving my coding skills.
 
